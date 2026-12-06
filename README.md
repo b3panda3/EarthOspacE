@@ -161,6 +161,8 @@ All AI features are powered by **IBM Granite** on **watsonx.ai**:
 - **Repository**: [github.com/b3panda3/EarthOspacE](https://github.com/b3panda3/EarthOspacE)
 - **Deadline**: August 31, 2026
 
+Individual Contributor/s https://github.com/hassanameerahmad – Contributed to the development of this project.
+
 ## License
 
 MIT
